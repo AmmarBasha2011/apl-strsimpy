@@ -3,7 +3,7 @@
  "package": "strsimpy",
  "version": "1.0.0",
  "title": "مكتبة strsimpy للغة APL",
- "description": "مكتبة strsimpy للغة APL. كلمات عربية للغة APL تلف حزمة strsimpy.",
+ "description": "قياس تشابه النصوص ومسافاتها بأسماء عربية: جاكارد وجوتوه وكوساين.",
  "entry": "strsimpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
